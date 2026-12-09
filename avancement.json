@@ -2404,20 +2404,138 @@
    2002,
    2001,
    2000
+  ],
+  "ZUGU": [
+   2026
+  ],
+  "ZLGY": [
+   2026
+  ],
+  "YGRM": [
+   2026
+  ],
+  "ZUGZ": [
+   2026
+  ],
+  "AGGN": [
+   2026
+  ],
+  "LTFG": [
+   2009,
+   2008,
+   2007,
+   2006,
+   2005,
+   2003,
+   2002,
+   2001,
+   2000
+  ],
+  "ENHK": [
+   2004,
+   2003,
+   2002,
+   2001,
+   2000
+  ],
+  "RJTH": [
+   2026
+  ],
+  "ZJHK": [
+   2002,
+   2001,
+   2000
+  ],
+  "FYHI": [
+   2026
+  ],
+  "VRMH": [
+   2023,
+   2022,
+   2021,
+   2020,
+   2019,
+   2018,
+   2017,
+   2016,
+   2015,
+   2014,
+   2013,
+   2012,
+   2011,
+   2010,
+   2009,
+   2008,
+   2007,
+   2006,
+   2005,
+   2004,
+   2003,
+   2002,
+   2001,
+   2000
+  ],
+  "HEAX": [
+   2024,
+   2008,
+   2006,
+   2005,
+   2004,
+   2002,
+   2001,
+   2000
+  ],
+  "ZLHB": [
+   2026
+  ],
+  "VOHB": [
+   2015,
+   2014,
+   2013,
+   2012,
+   2011,
+   2010,
+   2009,
+   2008,
+   2007,
+   2006,
+   2005,
+   2004,
+   2003,
+   2002,
+   2001,
+   2000
+  ],
+  "ZGHC": [
+   2026
+  ],
+  "PAHC": [
+   2004,
+   2003,
+   2002,
+   2001,
+   2000
+  ],
+  "ZGCZ": [
+   2026
+  ],
+  "OPKD": [
+   2026
   ]
  },
  "source": "Iowa Environmental Mesonet (Iowa State University), archive ASOS/METAR, accès libre",
  "aeroports_prevus": 600,
- "aeroports_ranges": 351,
- "aeroports_restants": 24,
- "restants": 24,
- "fichiers": 8027,
- "bulletins": 72701448,
- "taille_mo": 1000.4,
+ "aeroports_ranges": 363,
+ "aeroports_restants": 0,
+ "restants": 0,
+ "fichiers": 8289,
+ "bulletins": 74924971,
+ "taille_mo": 1028.2,
  "plein": false,
  "sans_donnees": [
   "AGGC",
   "AGGF",
+  "AGGN",
   "AGOK",
   "AYBK",
   "AYCH",
@@ -2436,6 +2554,7 @@
   "FGMY",
   "FNDU",
   "FNNG",
+  "FYHI",
   "FZBO",
   "FZFK",
   "FZKA",
@@ -2486,10 +2605,12 @@
   "OPDB",
   "OPDG",
   "OPGT",
+  "OPKD",
   "PACH",
   "PAEE",
   "PKMA",
   "RCKU",
+  "RJTH",
   "RPEN",
   "RPLE",
   "RPLK",
@@ -2596,6 +2717,7 @@
   "YEML",
   "YFLI",
   "YFTZ",
+  "YGRM",
   "YGTE",
   "YGTH",
   "YPMP",
@@ -2607,13 +2729,17 @@
   "ZBDT",
   "ZBER",
   "ZGCD",
+  "ZGCZ",
   "ZGFS",
+  "ZGHC",
   "ZGXX",
   "ZHES",
   "ZKSD",
   "ZLDH",
   "ZLGL",
   "ZLGM",
+  "ZLGY",
+  "ZLHB",
   "ZLXH",
   "ZLYA",
   "ZMBH",
@@ -2632,6 +2758,8 @@
   "ZUDC",
   "ZUDR",
   "ZUDX",
+  "ZUGU",
+  "ZUGZ",
   "ZUWL",
   "ZWBL",
   "ZWFY",
@@ -2643,6 +2771,6 @@
   "ZYDU",
   "ZYFY"
  ],
- "maj": "2026-12-09 20:00 UTC",
- "etat": "rattrapage en cours"
+ "maj": "2026-12-09 21:02 UTC",
+ "etat": "complet"
 }
