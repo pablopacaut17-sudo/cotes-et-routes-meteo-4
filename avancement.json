@@ -2530,7 +2530,7 @@
  "restants": 0,
  "fichiers": 8289,
  "bulletins": 74924971,
- "taille_mo": 1029.2,
+ "taille_mo": 1029.3,
  "plein": false,
  "sans_donnees": [
   "AGGC",
@@ -2771,6 +2771,6 @@
   "ZYDU",
   "ZYFY"
  ],
- "maj": "2026-12-17 01:57 UTC",
+ "maj": "2026-12-17 02:44 UTC",
  "etat": "complet"
 }
