@@ -1,5 +1,5 @@
 {
- "maj_annee_en_cours": "2026-12-30",
+ "maj_annee_en_cours": "2026-12-31",
  "annees_vides": {
   "VLBK": [
    2026
@@ -2530,7 +2530,7 @@
  "restants": 0,
  "fichiers": 8289,
  "bulletins": 74924971,
- "taille_mo": 1031.1,
+ "taille_mo": 1031.2,
  "plein": false,
  "sans_donnees": [
   "AGGC",
@@ -2771,6 +2771,6 @@
   "ZYDU",
   "ZYFY"
  ],
- "maj": "2026-12-31 09:27 UTC",
+ "maj": "2026-12-31 10:48 UTC",
  "etat": "complet"
 }
